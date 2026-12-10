@@ -294,6 +294,19 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.6.0</version>
       </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-failsafe-plugin</artifactId>
+        <version>3.6.0</version>
+        <executions>
+          <execution>
+            <goals>
+              <goal>integration-test</goal>
+              <goal>verify</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
 
       <!-- JaCoCo plugin -->
       <plugin>
@@ -317,7 +330,7 @@
           </execution>
           <execution>
             <id>report</id>
-            <phase>test</phase>
+            <phase>verify</phase>
             <goals><goal>report</goal></goals>
           </execution>
         </executions>

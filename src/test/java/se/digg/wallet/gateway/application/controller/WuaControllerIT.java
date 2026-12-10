@@ -38,7 +38,7 @@ import tools.jackson.databind.ObjectMapper;
 @WalletProviderMock
 @Testcontainers
 @ActiveProfiles("test")
-class WuaControllerIntegrationTest {
+class WuaControllerIT {
 
   @Container
   @ServiceConnection

@@ -39,7 +39,7 @@ import tools.jackson.databind.ObjectMapper;
 @WalletAccountMock
 @Testcontainers
 @ActiveProfiles("test")
-class AccountControllerAuthenticatedIntegrationTest {
+class AccountControllerAuthenticatedIT {
 
   @Container
   @ServiceConnection
